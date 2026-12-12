@@ -30,4 +30,6 @@ services:
     #   tsdproxy.enable: "true"
     #   tsdproxy.name: clawback
     #   tsdproxy.port.1: "443/https:3000/http"
+    #   # v3 only, after copying the icon as described in packaging/tsdproxy/README.md:
+    #   tsdproxy.dash.icon: "local/clawback.svg"
     restart: unless-stopped

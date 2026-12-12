@@ -74,6 +74,12 @@ services:
 
 Then open `https://clawback.<your-tailnet>.ts.net`. Tailscale handles who can reach it, so the `PASSWORD` login is optional here. Keep it if others share your tailnet. Don't add `tailscale_funnel` to the port: that would put the page, and its Delete command, on the public internet.
 
+### Dashboard icon (TSDProxy v3)
+
+Use the [ready-to-copy Clawback icon and label](../packaging/tsdproxy/README.md).
+Copy the SVG into TSDProxy's icons directory, then add the label to Clawback's
+existing service labels. No custom image is needed.
+
 ## GPU acceleration
 
 A GPU is optional. Without one, the map is drawn in software and the stream is encoded on the CPU, which works fine for a disk map. If you pass a GPU through, Selkies detects it at startup and uses it for both drawing and video encoding, and Clawback renders on it too. Nothing else needs setting.
