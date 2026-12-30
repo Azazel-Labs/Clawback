@@ -1,8 +1,8 @@
 version = 2
 
 [readme]
-source = "95f33658138ce8be8ce5e45272ecc321b54c10d616bf882555245f69c24d745a"
-translation = "7749557a9de87505ab7c275046b56a90a1acd6b17fbbfa9528bf77e788e9098e"
+source = "2ecc28eca7e784138e0f33191faf4ec13ebc7a0c25d253961e2f40420431e901"
+translation = "be5f83886de8e0fa3e58b040117f5723a5098baf288085fd41999a7ea6a0b7c8"
 
 [messages.a-fast-cross-platform-disk-space-map]
 source = "A fast, cross-platform disk space map."
